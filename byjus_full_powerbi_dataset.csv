@@ -1,0 +1,14 @@
+Year,Users_Millions,Paid_Users_Millions,Revenue_CrINR,Loss_CrINR,Valuation_USD_Bn,Employees,Funding_USD_Mn,Profit_Margin_%,Revenue_per_User_INR,User_Conversion_%,Major_Event
+2008,0.01,0,0,0,0,1,0,0,0,0,Company Founded
+2011,0.05,0,0,0,0,20,0,0,0,0,Offline Coaching Expansion
+2015,5,0.2,50,20,0.5,200,25,60,1000,4,App Launch
+2016,10,0.5,150,40,1,500,75,73,1500,5,Unicorn Status
+2017,15,1,300,60,3,1000,150,80,2000,6.6,National Growth
+2018,20,1.5,490,90,5,2000,400,82,2450,7.5,Disney Partnership
+2019,35,2.8,1430,220,8,3500,800,85,4085,8,Global Expansion
+2020,80,5,2420,260,11,5000,1200,89,3025,6.25,COVID Growth Surge
+2021,150,7,2800,4500,22,15000,2500,-60,1867,4.6,Major Acquisitions
+2022,180,8,3500,8000,22,25000,1000,-128,1944,4.4,Loss Increase
+2023,170,7.5,3100,8200,10,15000,250,-165,1823,4.4,Valuation Drop
+2024,165,7,2900,7500,5,12000,0,-159,1758,4.2,Layoffs & Restructuring
+2025,160,6.8,2700,6000,3,11000,0,-122,1687,4.25,Stabilization Phase
